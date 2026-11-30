@@ -1,8 +1,9 @@
 package accountgenerator;
 
+import java.io.Serializable;
 import java.util.Scanner;
 
-public class Employee
+public class Employee implements Serializable
 {
     private final String name, username, email;
     private String password;
