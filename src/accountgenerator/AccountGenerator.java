@@ -2,8 +2,6 @@ package accountgenerator;
 
 import java.io.*;
 
-import static java.util.Collections.reverse;
-
 public class AccountGenerator
 {
     static void main(String[] args) throws ClassNotFoundException
