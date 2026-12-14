@@ -69,9 +69,7 @@ public class EmployeeInfo
     {
         String name = "";
         System.out.println("Please enter first and last name: ");
-        Scanner in = new Scanner(System.in);
         name = in.nextLine();
-        in.close();
         return name;
     }
 
@@ -102,7 +100,7 @@ public class EmployeeInfo
             this.deptId = id;
         }
         else
-            this.deptId = "None01";
+            this.deptId = "None00";
     }
 
     private String getId()

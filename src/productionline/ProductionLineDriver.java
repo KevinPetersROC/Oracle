@@ -10,6 +10,7 @@ public class ProductionLineDriver
     {
         ArrayList<Product> productionLine = new ArrayList<Product>();
         EmployeeInfo employee = new EmployeeInfo();
+        ProcessFiles f = new ProcessFiles();
 
         productionLine.add(new AudioPlayer("JBL","Decent Audio"));
         productionLine.add(new MoviePlayer("LG Screen", new Screen("600x400",60,10)));
@@ -18,6 +19,8 @@ public class ProductionLineDriver
         Collections.sort(productionLine);
         System.out.println("Products Sorted");
         System.out.println(productionLine);
+        f.writeFile(productionLine);
+        f.writeFile(employee);
         System.out.println(employee);
     }
 }
